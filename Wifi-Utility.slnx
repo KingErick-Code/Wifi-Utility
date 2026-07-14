@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Wifi-Utility/Wifi-Utility.vcxproj" Id="df736822-61ae-4558-8dee-9c45ce54f585" />
+</Solution>
